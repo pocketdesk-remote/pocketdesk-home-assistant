@@ -2,8 +2,25 @@
 
 <h1 align="center">PocketDesk Remote for Home Assistant</h1>
 
-<p align="center"><a href="#install-step-by-step">Install</a> &nbsp;·&nbsp; <a href="#cost">Cost</a> &nbsp;·&nbsp; <a href="#help">Help</a> &nbsp;·&nbsp; <a href="https://pocketdesk.cc/en/">Website</a> &nbsp;·&nbsp; <a href="https://pocketdesk.cc/en/download/">Download</a></p>
+<p align="center"><a href="#install">Install</a> &nbsp;·&nbsp; <a href="#cost">Cost</a> &nbsp;·&nbsp; <a href="#help">Help</a> &nbsp;·&nbsp; <a href="https://pocketdesk.cc/en/">Website</a> &nbsp;·&nbsp; <a href="https://pocketdesk.cc/en/download/">Download</a></p>
 <p align="center"><b>English</b> &nbsp;|&nbsp; <a href="README.zh-TW.md">繁體中文</a></p>
+
+Open your own Home Assistant from your phone or tablet when you’re away from home. This is the app you install in Home Assistant itself (formerly called an add-on; “PocketDesk in Home Assistant” on this page).
+
+## Install
+
+**[Add to my Home Assistant](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fpocketdesk-remote%2Fpocketdesk-home-assistant)**, or copy this address:
+
+```text
+https://github.com/pocketdesk-remote/pocketdesk-home-assistant
+```
+
+1. **Add the repository.** Use the link above. Or go to **Settings > Apps > Install app**, choose **Repositories** from the top-right menu, paste the address and select **Add**.
+2. **Install and start.** Find **PocketDesk Remote**, select **Install** and **Start**, then turn on **Show in sidebar**.
+3. **Pair your phone.** Open **PocketDesk** in the sidebar. In PocketDesk Remote on your phone, add a **Connect** connection and enter the pairing code (or scan the QR code).
+4. **Allow it.** Back in Home Assistant, choose how long and select **Allow** within 2 minutes. Then sign in with your own Home Assistant account.
+
+You need Home Assistant OS (with Supervisor 2026.10.4 or later) on a 64-bit Intel/AMD (amd64) or 64-bit ARM (aarch64) machine, an administrator account in Home Assistant, and an iPhone, iPad or Android device with PocketDesk Remote 1.3.0 or later.
 
 <p align="center">
   <a href="https://apps.apple.com/app/pocketdesk-remote/id6836139313"><img src="images/badges/app-store.svg" height="48" alt="Download on the App Store"></a>
@@ -11,13 +28,37 @@
   <a href="https://play.google.com/store/apps/details?id=io.github.lwho.pocketdesk"><img src="images/badges/google-play.png" height="48" alt="Get it on Google Play"></a>
 </p>
 
-> [!NOTE]
-> **Free to use, with no account to create.** At home, or whenever your phone can connect directly, there’s no time limit. Only connections relayed through our servers have time, speed and daily limits. For free, **one phone or tablet can be connected at a time**. You can pair as many as you like: when one disconnects, the next can connect. A Connect plan lets several connect at the same time.
-
 > [!IMPORTANT]
 > You need PocketDesk Remote 1.3.0 or later. Version 1.3.0 for iPhone and Android is on its way to the App Store and Google Play.
 
-Open your own Home Assistant from your phone or tablet when you’re away from home. This repository contains the app you install in Home Assistant itself (formerly called an add-on; “PocketDesk in Home Assistant” on this page). It connects your Home Assistant to PocketDesk Remote on your phone.
+<details>
+<summary><b>Allowing a phone</b></summary>
+
+- **Just this once**: ends when this session ends.
+- **Today**: until the end of today, then you’re asked again.
+- **Always allow this device**: you aren’t asked again. Choose this for your own phone, so it also works when nobody is at home.
+- Each phone or tablet pairs once. From then on, open PocketDesk Remote and tap this connection.
+- Only allow phones you trust. To Home Assistant, a phone connected through PocketDesk counts as being on your home network. Webhooks that only accept the local network also work from that phone, without a sign-in.
+
+</details>
+
+<details>
+<summary><b>If you get stuck</b></summary>
+
+- **PocketDesk Remote isn’t in the app store.** Check that the address in step 1 is in the list, then reload the page. It only appears on 64-bit systems.
+- **It doesn’t start.** Update Home Assistant, then start it again. If it still doesn’t start, open its **Log** and email us what it says, without pairing codes or passwords.
+- **The phone says it can’t find the pairing code or the other side isn’t online.** Check that PocketDesk is running, that **Allow connections** is on, and that your home is online. Then enter the code again.
+- **No request appears in Home Assistant.** Keep the PocketDesk page open and pair again from your phone. A request ends after 2 minutes.
+
+</details>
+
+> [!NOTE]
+> **Free to use, with no account to create.** At home, or whenever your phone can connect directly, there’s no time limit. Only connections relayed through our servers have time, speed and daily limits. For free, **one phone or tablet can be connected at a time**. You can pair as many as you like: when one disconnects, the next can connect. A Connect plan lets several connect at the same time.
+
+## How it looks
+
+<p align="center"><img src="images/screens-en.png" width="100%" alt="Three steps: enter the pairing code, allow your phone, open your dashboard"></p>
+<p align="center"><sub>Sample data. The dashboard on the right is an illustration.</sub></p>
 
 ## Highlights
 
@@ -26,68 +67,6 @@ Open your own Home Assistant from your phone or tablet when you’re away from h
 | No port forwarding, no fixed IP address, no domain name. | We can’t read what you see or do, even when it’s relayed. | Each phone pairs once, and you allow it in Home Assistant. |
 | **Your own sign-in** | **iPhone, iPad and Android** | **Your computers, too** |
 | Everyone uses their own Home Assistant account, with two-factor authentication. | One app for phones and tablets. | The same app connects to Mac, Windows and Linux computers. |
-
-## How it looks
-
-<p align="center"><img src="images/screens-en.png" width="100%" alt="Three steps: enter the pairing code, allow your phone, open your dashboard"></p>
-<p align="center"><sub>Sample data. The dashboard on the right is an illustration.</sub></p>
-
-## Install, step by step
-
-Do one step at a time, in this order. Each step tells you what you should see before you go on.
-
-**Before you start**, you need Home Assistant OS (with Supervisor 2026.10.4 or later) on a 64-bit Intel/AMD (amd64) or 64-bit ARM (aarch64) machine, an administrator account in Home Assistant, and an iPhone, iPad or Android device with PocketDesk Remote 1.3.0 or later.
-
-The ARM version has been tested on ARM computers, but not yet on a Raspberry Pi or Home Assistant Green. If you run into a problem, write to support@pocketdesk.cc.
-
-1. **Update Home Assistant.** Go to **Settings > System > Updates** and install any update for Home Assistant.
-
-   You should see: no Home Assistant updates waiting.
-2. **Get the app on your phone.** Install PocketDesk Remote from the store links on this page.
-
-   You should see: PocketDesk Remote on your phone.
-3. **Add this source.** In Home Assistant, go to **Settings > Apps > Install app**. Open the menu at the top right, choose **Repositories**, paste the address below and select **Add**.
-
-   ```text
-   https://github.com/pocketdesk-remote/pocketdesk-home-assistant
-   ```
-
-   You can also [open the “Add app repository” window directly](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fpocketdesk-remote%2Fpocketdesk-home-assistant).
-
-   You should see: the address in the list.
-4. **Install it.** Find **PocketDesk Remote** in the app store, open it and select **Install**.
-
-   You should see: a **Start** button when it’s installed.
-5. **Start it.** Select **Start**, then turn on **Show in sidebar**.
-
-   You should see: **PocketDesk** in the sidebar.
-6. **Open PocketDesk in the sidebar.** Keep this page open for the next steps.
-
-   You should see: **This Home Assistant** and a 12-digit pairing code. If the digits are hidden, select the eye icon.
-7. **Add the connection on your phone.** In PocketDesk Remote, add a connection, choose **Connect**, enter the pairing code (or scan the QR code) and tap **Pair**.
-
-   You should see: a message on your phone asking you to allow it on the other side.
-8. **Allow your phone in Home Assistant.** Your phone’s name appears on the PocketDesk page. Do this within 2 minutes. Choose how long, then select **Allow**:
-   - **Just this once**: ends when this session ends.
-   - **Today**: until the end of today, then you’re asked again.
-   - **Always allow this device**: you aren’t asked again. Choose this for your own phone, so it also works when nobody is at home.
-
-   You should see: Home Assistant opening on your phone.
-9. **Sign in** with your own Home Assistant account.
-
-   You should see: your dashboard.
-
-**From then on**, open PocketDesk Remote and tap this connection. Each phone or tablet pairs once.
-
-<details>
-<summary><b>If you get stuck</b></summary>
-
-- **PocketDesk Remote isn’t in the app store.** Check that the address in step 3 is in the list, then reload the page. It only appears on 64-bit systems.
-- **It doesn’t start.** Update Home Assistant, then start it again. If it still doesn’t start, open its **Log** and email us what it says, without pairing codes or passwords.
-- **The phone says it can’t find the pairing code or the other side isn’t online.** Check that PocketDesk is running, that **Allow connections** is on, and that your home is online. Then enter the code again.
-- **No request appears in Home Assistant.** Keep the PocketDesk page open and pair again from your phone. A request ends after 2 minutes.
-
-</details>
 
 ## Cost
 
@@ -130,6 +109,7 @@ One Home Assistant counts as one computer on a Connect plan. For current limits 
 - In PocketDesk Remote on your phone you can’t upload or download files, or use the microphone (including voice assistants).
 - Home Assistant doesn’t open in the Mac, Windows, Linux or web versions of PocketDesk.
 - Home Assistant Container isn’t supported, because it can’t install apps. Neither are 32-bit systems.
+- The ARM version has been tested on ARM computers, but not yet on a Raspberry Pi or Home Assistant Green. If you run into a problem, write to support@pocketdesk.cc.
 
 </details>
 
