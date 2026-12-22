@@ -6,8 +6,6 @@ This is PocketDesk for Home Assistant: an app you install in Home Assistant itse
 
 **Free to use, with no account to create.** At home, or whenever your phone can connect directly, there’s no time limit. Only connections relayed through our servers have time, speed and daily limits. For free, **one phone or tablet can be connected at a time**. You can pair as many as you like: when one disconnects, the next can connect. A Connect plan lets several connect at the same time.
 
-You need PocketDesk Remote 1.3.0 or later. Version 1.3.0 for iPhone and Android is on its way to the App Store and Google Play.
-
 Website: [pocketdesk.cc](https://pocketdesk.cc/en/) · [Download](https://pocketdesk.cc/en/download/) · [Connect](https://pocketdesk.cc/en/connect/) · [Privacy](https://pocketdesk.cc/en/privacy/)
 
 ## Install, step by step
@@ -138,8 +136,6 @@ The core of PocketDesk in Home Assistant isn’t open source. See the LICENSE an
 
 **可以免費使用，不用註冊帳號。** 在家裡，或手機能直接連線時，不限時間；只有經過我們的伺服器轉送時，才有時間、速度與每日次數的限制。免費使用時，**同時只能連一支手機或平板**；可以配對很多支，前一支中斷後，下一支就能連。家人要同時使用，需要 Connect 方案。
 
-需要 PocketDesk Remote 1.3.0 以上；iPhone 與 Android 的 1.3.0 正在準備上架。
-
 官網：[pocketdesk.cc](https://pocketdesk.cc/) · [下載](https://pocketdesk.cc/download/) · [Connect](https://pocketdesk.cc/connect/) · [隱私權政策](https://pocketdesk.cc/privacy/)
 
 ## 安裝步驟
@@ -230,7 +226,7 @@ ARM 版已在 ARM 電腦上測試過，但還沒有在 Raspberry Pi 或 Home Ass
 ## 更新與移除
 
 - **更新**：配對與方案都會保留。
-- **移除再重新安裝**：會變成新的一台電腦，每支手機都要重新配對，解鎖碼也會多占一個名額。不正常時，請先試著重新啟動 Home Assistant 裡的 PocketDesk。
+- **移除再重新安裝**：會變成新的一台電腦，每支手機都要重新配對，解鎖碼也會多占一個名額。不正常時，請先到**設定 > 應用程式 > PocketDesk Remote**，按**重啟**。
 
 ## 備份與還原
 

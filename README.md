@@ -28,9 +28,6 @@ You need Home Assistant OS (with Supervisor 2026.10.4 or later) on a 64-bit Inte
   <a href="https://play.google.com/store/apps/details?id=io.github.lwho.pocketdesk"><img src="images/badges/google-play.png" height="48" alt="Get it on Google Play"></a>
 </p>
 
-> [!IMPORTANT]
-> You need PocketDesk Remote 1.3.0 or later. Version 1.3.0 for iPhone and Android is on its way to the App Store and Google Play.
-
 <details>
 <summary><b>Allowing a phone</b></summary>
 

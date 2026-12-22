@@ -28,9 +28,6 @@ https://github.com/pocketdesk-remote/pocketdesk-home-assistant
   <a href="https://play.google.com/store/apps/details?id=io.github.lwho.pocketdesk"><img src="images/badges/google-play.png" height="48" alt="在 Google Play 取得"></a>
 </p>
 
-> [!IMPORTANT]
-> 需要 PocketDesk Remote 1.3.0 以上；iPhone 與 Android 的 1.3.0 正在準備上架。
-
 <details>
 <summary><b>允許手機</b></summary>
 
