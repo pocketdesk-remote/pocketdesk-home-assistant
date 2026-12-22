@@ -1,0 +1,43 @@
+#include <tunables/global>
+
+profile pocketdesk flags=(attach_disconnected,mediate_deleted) {
+  #include <abstractions/base>
+
+  /sbin/docker-init ix,
+  /dev/init ix,
+  /pocketdesk-ha rix,
+
+  network inet stream,
+  network inet dgram,
+  network inet6 stream,
+  network inet6 dgram,
+  network netlink raw,
+  unix,
+
+  signal (send, receive) peer=@{profile_name},
+  signal (receive) peer=unconfined,
+
+  /data/ r,
+  /data/** rwk,
+  /run/ rw,
+  /run/** rwk,
+  /licenses/** r,
+
+  /etc/resolv.conf r,
+  /etc/hosts r,
+  /etc/hostname r,
+  /etc/os-release r,
+  owner @{PROC}/@{pid}/** r,
+  owner @{PROC}/@{pid}/oom_score_adj rw,
+  @{PROC}/meminfo r,
+  @{PROC}/net/** r,
+  /sys/fs/cgroup/** r,
+  /sys/class/net/ r,
+  /sys/devices/**/net/** r,
+
+  deny /bin/** x,
+  deny /usr/bin/** x,
+  deny /config/** rwklx,
+  deny /ssl/** rwklx,
+  deny /share/** rwklx,
+}

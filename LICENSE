@@ -1,0 +1,31 @@
+Copyright (c) 2026 PocketDesk. All rights reserved.
+
+1. What this covers
+   The files in this repository: configuration, documentation and images
+   (the "Files"). The PocketDesk Remote app that is installed in Home
+   Assistant (formerly called an add-on; "PocketDesk in Home Assistant") is
+   delivered as a container image. The image and the PocketDesk Remote apps
+   for phones, tablets and computers are not in this repository and are not
+   open source. Their use is covered by the PocketDesk terms of use:
+   https://pocketdesk.cc/en/terms/
+
+2. What you may do
+   You may download and copy the Files as needed to install, use and update
+   PocketDesk in Home Assistant on your own Home Assistant systems, and to
+   report problems or suggest changes.
+
+3. What is not granted
+   No open-source license is granted. All other rights are reserved. Nothing
+   here grants a right to use the PocketDesk name, logo or icon.
+
+4. Other people's rights
+   Software in the container image that was made by others stays under its own
+   licenses; see THIRD_PARTY_NOTICES.md. The store badges belong to Apple Inc.
+   and Google LLC. Home Assistant is a trademark of its owner. PocketDesk is
+   not affiliated with or endorsed by Home Assistant.
+
+5. No warranty
+   The Files are provided "as is", without warranty of any kind, to the extent
+   the law allows.
+
+Questions: support@pocketdesk.cc

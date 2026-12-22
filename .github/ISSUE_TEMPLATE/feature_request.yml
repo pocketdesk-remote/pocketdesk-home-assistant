@@ -1,0 +1,31 @@
+name: Suggest a feature / 功能建議
+description: Something you’d like PocketDesk in Home Assistant (an app, formerly called an add-on) to do. 希望 Home Assistant 裡的 PocketDesk（應用程式，以前叫附加元件）能做到的事。
+title: "[Suggestion] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. **Never post pairing codes, unlock codes, passwords, or complete logs.**
+        這一頁所有人都看得到。**請不要貼上配對碼、解鎖碼、密碼或完整的記錄。**
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do? / 你想做到什麼？
+      description: Describe the situation rather than the solution. 請描述情況，不一定要寫解法。
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today? / 現在怎麼做？
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea / 你的想法
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: Before you send / 送出前
+      options:
+        - label: I checked that there are no pairing codes, unlock codes, passwords or complete logs here. 我確認過沒有配對碼、解鎖碼、密碼或完整記錄。
+          required: true

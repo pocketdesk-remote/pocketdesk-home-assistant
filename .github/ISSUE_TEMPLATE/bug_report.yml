@@ -1,0 +1,64 @@
+name: Report a problem / 回報問題
+description: Something in PocketDesk in Home Assistant (an app, formerly called an add-on) doesn’t work. Home Assistant 裡的 PocketDesk（應用程式，以前叫附加元件）有地方不正常。
+title: "[Problem] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Stop: this page is public / 這一頁所有人都看得到
+        **Never post pairing codes, unlock codes, passwords, or complete logs.** Check screenshots too.
+        **請不要貼上配對碼、解鎖碼、密碼或完整的記錄。** 截圖也請先檢查。
+
+        If you need to send any of these, or this is a security problem, email support@pocketdesk.cc instead.
+        需要提供這些資料，或是安全問題，請改寄 support@pocketdesk.cc。
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / 發生什麼事？
+      description: What did you do, what did you expect, and what did you see? 你做了什麼、預期會怎樣、實際看到什麼？
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen? / 在哪裡發生？
+      options:
+        - Installing or starting PocketDesk in Home Assistant / 安裝或啟動 Home Assistant 裡的 PocketDesk
+        - Pairing or approving / 配對或允許
+        - Connecting on the home network / 在家裡的網路連線
+        - Connecting from outside / 從外面連線
+        - Signing in to Home Assistant / 登入 Home Assistant
+        - Using Home Assistant in the app / 在 App 裡使用 Home Assistant
+        - Something else / 其他
+    validations:
+      required: true
+  - type: input
+    id: ha-app-version
+    attributes:
+      label: Version of PocketDesk in Home Assistant / Home Assistant 裡的 PocketDesk 版本
+    validations:
+      required: true
+  - type: input
+    id: ha-version
+    attributes:
+      label: Home Assistant version and machine / Home Assistant 版本與機器
+      placeholder: "2026.12, Raspberry Pi 5"
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: Phone or tablet, and PocketDesk Remote version / 手機或平板，以及 PocketDesk Remote 版本
+      description: The version is at the bottom of the app’s settings. 版本在 App 設定的最下面。
+  - type: textarea
+    id: message
+    attributes:
+      label: Error message / 錯誤訊息
+      description: Only the few lines around the error, with codes, names and addresses removed. 只貼錯誤前後幾行，先刪掉代碼、名稱與位址。
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: Before you send / 送出前
+      options:
+        - label: I checked that there are no pairing codes, unlock codes, passwords or complete logs here. 我確認過沒有配對碼、解鎖碼、密碼或完整記錄。
+          required: true
