@@ -40,6 +40,15 @@ You need Home Assistant OS (with Supervisor 2026.10.4 or later) on a 64-bit Inte
 </details>
 
 <details>
+<summary><b>The PocketDesk page in Home Assistant</b></summary>
+
+- **Language and appearance**: under **General**, choose **Language** (**System**, or one of 9 languages) and **Appearance** (**System**, **Light** or **Dark**). The change applies at once.
+- **Current connections**: see whether each one is **LAN**, **Direct** or **Relay**, that it’s **Encrypted**, and how long it has been connected.
+- **Your plan**: under **Connect plan**, see the last four characters of your unlock code, the computers activated and this month’s relay usage. Details are in [the documentation](pocketdesk/DOCS.md#the-pocketdesk-page).
+
+</details>
+
+<details>
 <summary><b>If you get stuck</b></summary>
 
 - **PocketDesk Remote isn’t in the app store.** Check that the address in step 1 is in the list, then reload the page. It only appears on 64-bit systems.

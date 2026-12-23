@@ -62,6 +62,16 @@ The ARM version has been tested on ARM computers, but not yet on a Raspberry Pi 
 - **The phone says it can’t find the pairing code or the other side isn’t online.** Check that PocketDesk is running, that **Allow connections** is on, and that your home is online. Then enter the code again.
 - **No request appears in Home Assistant.** Keep the PocketDesk page open and pair again from your phone. A request ends after 2 minutes.
 
+## The PocketDesk page
+
+**Language and appearance.** Under **General**, choose **Language**: **System**, or one of 9 languages (English, 繁體中文, 简体中文, 日本語, 한국어, Español, Français, Italiano, Português (Brasil)). Choose **Appearance**: **System**, **Light** or **Dark**. The change applies at once and is remembered by that browser.
+
+**Pairing a phone.** A pairing request reminds you to only allow yourself or someone you trust. If someone calls and asks you to read out a pairing code, it’s usually a scam.
+
+**Current connections.** Each one shows whether it’s **LAN**, **Direct** or **Relay**, that it’s **Encrypted**, and how long it has been connected. **Disconnect** ends it. If you opened the page from the phone app, you’re asked to confirm first, because you may be disconnecting the phone you’re using.
+
+**Your plan.** With a Connect plan, **Connect plan** can show **Unlock code** (only the last four characters), **Systems activated** (how many of the allowed computers are in use) and **Relay used this month**. A value that isn’t known isn’t shown. The last four characters only appear for a code entered on version 1.0.2 or later: if you entered yours before, select **Enter a New Unlock Code…** and enter the same code again. The plan section isn’t shown when you open the page from the phone app.
+
 ## Signing in
 
 **Only allow phones you trust.** To Home Assistant, a phone connected through PocketDesk counts as being on your home network. Accounts set to **Local access only**, and webhooks that only accept the local network, also work from that phone. Those webhooks don’t need a sign-in.
@@ -191,6 +201,16 @@ ARM 版已在 ARM 電腦上測試過，但還沒有在 Raspberry Pi 或 Home Ass
 - **啟動不了。** 先更新 Home Assistant，再啟動一次。還是不行的話，打開它的**日誌**，把內容寄給我們，請先拿掉配對碼與密碼。
 - **手機說找不到配對碼，或對方不在線上。** 確認 PocketDesk 正在執行、**允許連線**是打開的，而且家裡能上網，再輸入一次配對碼。
 - **Home Assistant 沒有出現請求。** 保持 PocketDesk 那一頁打開，從手機再配對一次。每個請求 2 分鐘後會結束。
+
+## PocketDesk 頁
+
+**語言與外觀。** 在**一般**選**語言**：**跟隨系統**，或 9 種語言之一（English、繁體中文、简体中文、日本語、한국어、Español、Français、Italiano、Português (Brasil)）。再選**外觀**：**跟隨系統**、**淺色**或**深色**。選了立刻套用，由這個瀏覽器記住。
+
+**配對手機。** 配對請求會提醒你只允許自己或你信任的人。有人打電話要你唸出配對碼，通常是詐騙。
+
+**目前的連線。** 每個連線會寫出是**區網**、**直連**或**中繼**、**已加密**，以及連了多久。按**中斷連線**就會結束。從手機 App 打開這一頁時會先請你確認，因為你中斷的可能是正在用的這支手機。
+
+**你的方案。** 有 Connect 方案時，**Connect 方案**可能列出**解鎖碼**（只有末四碼）、**已開通台數**（可開通的台數用掉幾台）與**本月中繼用量**。不知道的數值就不顯示。末四碼只有在 1.0.2 以上輸入的解鎖碼才會出現：之前就輸入過的，按**輸入新的解鎖碼…**，再輸入同一組。從手機 App 打開這一頁時沒有方案這一區。
 
 ## 登入
 

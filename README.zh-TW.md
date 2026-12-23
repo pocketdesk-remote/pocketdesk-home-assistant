@@ -40,6 +40,15 @@ https://github.com/pocketdesk-remote/pocketdesk-home-assistant
 </details>
 
 <details>
+<summary><b>Home Assistant 裡的 PocketDesk 頁</b></summary>
+
+- **語言與外觀**：在**一般**選**語言**（**跟隨系統**，或 9 種語言之一）與**外觀**（**跟隨系統**、**淺色**、**深色**），選了立刻套用。
+- **目前的連線**：看得到每個連線是**區網**、**直連**或**中繼**、**已加密**，以及連了多久。
+- **你的方案**：在 **Connect 方案**看得到解鎖碼末四碼、已開通台數與本月中繼用量。詳情見[說明文件](pocketdesk/DOCS.md#pocketdesk-頁)。
+
+</details>
+
+<details>
 <summary><b>卡住的時候</b></summary>
 
 - **應用程式商店裡找不到 PocketDesk Remote。** 確認步驟 1 的網址在清單裡，再重新整理頁面。只有 64 位元系統會出現。
