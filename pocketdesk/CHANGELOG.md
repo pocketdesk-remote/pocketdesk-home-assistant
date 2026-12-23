@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.0.3
+
+You can now name your Home Assistant.
+
+- You name this Home Assistant yourself (up to 32 characters) on the PocketDesk page. This name is what phones show.
+- A new install must have a name before anyone can connect.
+- If you update from an earlier version, everything keeps working with the name “Home Assistant”, and you can change it.
+- Changing the name doesn’t disconnect anyone. Phones that are already paired keep the old name.
+
+現在可以幫你的 Home Assistant 取名字了。
+
+- 在 PocketDesk 頁自己輸入這台 Home Assistant 的名稱（最多 32 個字）。手機上顯示的就是這個名稱。
+- 新安裝要先輸入名稱，才能讓別人連線。
+- 從舊版更新的話，一切照常運作，名稱是「Home Assistant」，可以自己改。
+- 改名稱不會中斷連線。已經配對的手機保留原本的名稱。
+
 ## 1.0.2
 
 A clearer PocketDesk page.

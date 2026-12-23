@@ -17,7 +17,7 @@ https://github.com/pocketdesk-remote/pocketdesk-home-assistant
 
 1. **Add the repository.** Use the link above. Or go to **Settings > Apps > Install app**, choose **Repositories** from the top-right menu, paste the address and select **Add**.
 2. **Install and start.** Find **PocketDesk Remote**, select **Install** and **Start**, then turn on **Show in sidebar**.
-3. **Pair your phone.** Open **PocketDesk** in the sidebar. In PocketDesk Remote on your phone, add a **Connect** connection and enter the pairing code (or scan the QR code).
+3. **Pair your phone.** Open **PocketDesk** in the sidebar. On a new install, select **Enter Name…** and name this Home Assistant (up to 32 characters). Then, in PocketDesk Remote on your phone, add a **Connect** connection and enter the pairing code (or scan the QR code).
 4. **Allow it.** Back in Home Assistant, choose how long and select **Allow** within 2 minutes. Then sign in with your own Home Assistant account.
 
 You need Home Assistant OS (with Supervisor 2026.10.4 or later) on a 64-bit Intel/AMD (amd64) or 64-bit ARM (aarch64) machine, an administrator account in Home Assistant, and an iPhone, iPad or Android device with PocketDesk Remote 1.3.0 or later.
@@ -42,6 +42,7 @@ You need Home Assistant OS (with Supervisor 2026.10.4 or later) on a 64-bit Inte
 <details>
 <summary><b>The PocketDesk page in Home Assistant</b></summary>
 
+- **Name**: you name this Home Assistant yourself (up to 32 characters). A new install needs a name before anyone can connect. If you updated from an earlier version, it’s **Home Assistant** until you change it. Phones show this name. Changing it doesn’t disconnect anyone; phones that are already paired keep the old name.
 - **Language and appearance**: under **General**, choose **Language** (**System**, or one of 9 languages) and **Appearance** (**System**, **Light** or **Dark**). The change applies at once.
 - **Current connections**: see whether each one is **LAN**, **Direct** or **Relay**, that it’s **Encrypted**, and how long it has been connected.
 - **Your plan**: under **Connect plan**, see the last four characters of your unlock code, the computers activated and this month’s relay usage. Details are in [the documentation](pocketdesk/DOCS.md#the-pocketdesk-page).
@@ -102,7 +103,7 @@ One Home Assistant counts as one computer on a Connect plan. For current limits 
 <summary><b>Privacy</b></summary>
 
 - What you see and do in Home Assistant is end-to-end encrypted between your phone and your Home Assistant, even when it’s relayed. We can’t read it.
-- Our servers help the two sides find each other. For that they process device identifiers, the name and processor type of your Home Assistant machine, the PocketDesk version, connection records (such as times and how much data was relayed) and IP addresses. Details are in the [privacy policy](https://pocketdesk.cc/en/privacy/).
+- Our servers help the two sides find each other. For that they process device identifiers, the name you give this Home Assistant, the processor type of its machine, the PocketDesk version, connection records (such as times and how much data was relayed) and IP addresses. Details are in the [privacy policy](https://pocketdesk.cc/en/privacy/).
 - PocketDesk in Home Assistant doesn’t ask for access to your Home Assistant configuration folder, and doesn’t ask for permission to manage other apps in Home Assistant.
 
 </details>

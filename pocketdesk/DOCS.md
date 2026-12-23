@@ -39,17 +39,20 @@ The ARM version has been tested on ARM computers, but not yet on a Raspberry Pi 
    You should see: **PocketDesk** in the sidebar.
 6. **Open PocketDesk in the sidebar.** Keep this page open for the next steps.
 
-   You should see: **This Home Assistant** and a 12-digit pairing code. If the digits are hidden, select the eye icon.
-7. **Add the connection on your phone.** In PocketDesk Remote, add a connection, choose **Connect**, enter the pairing code (or scan the QR code) and tap **Pair**.
+   You should see: **This Home Assistant**. On a new install, it also says **Enter a name before anyone can connect.**
+7. **Name this Home Assistant.** Select **Enter Name…**, type a name of up to 32 characters and save it. Phones show this name.
+
+   You should see: a 12-digit pairing code. If the digits are hidden, select the eye icon.
+8. **Add the connection on your phone.** In PocketDesk Remote, add a connection, choose **Connect**, enter the pairing code (or scan the QR code) and tap **Pair**.
 
    You should see: a message on your phone asking you to allow it on the other side.
-8. **Allow your phone in Home Assistant.** Your phone’s name appears on the PocketDesk page. Do this within 2 minutes. Choose how long, then select **Allow**:
+9. **Allow your phone in Home Assistant.** Your phone’s name appears on the PocketDesk page. Do this within 2 minutes. Choose how long, then select **Allow**:
    - **Just this once**: ends when this session ends.
    - **Today**: until the end of today, then you’re asked again.
    - **Always allow this device**: you aren’t asked again. Choose this for your own phone, so it also works when nobody is at home.
 
    You should see: Home Assistant opening on your phone.
-9. **Sign in** with your own Home Assistant account.
+10. **Sign in** with your own Home Assistant account.
 
    You should see: your dashboard.
 
@@ -65,6 +68,8 @@ The ARM version has been tested on ARM computers, but not yet on a Raspberry Pi 
 ## The PocketDesk page
 
 **Language and appearance.** Under **General**, choose **Language**: **System**, or one of 9 languages (English, 繁體中文, 简体中文, 日本語, 한국어, Español, Français, Italiano, Português (Brasil)). Choose **Appearance**: **System**, **Light** or **Dark**. The change applies at once and is remembered by that browser.
+
+**Name.** You name this Home Assistant yourself, with up to 32 characters. A new install needs a name before anyone can connect. To change it later, select **Name** under **General**. The name is what phones show. Changing it doesn’t disconnect anyone, but phones that are already paired keep the old name.
 
 **Pairing a phone.** A pairing request reminds you to only allow yourself or someone you trust. If someone calls and asks you to read out a pairing code, it’s usually a scam.
 
@@ -105,7 +110,7 @@ Current limits and plans: [Learn about Connect](https://pocketdesk.cc/en/connect
 
 ## Updating and removing
 
-- **Updating** keeps your pairings and your plan.
+- **Updating** keeps your pairings and your plan. If you update from a version before 1.0.3, everything keeps working with the name **Home Assistant**, and you can change it.
 - **Removing and reinstalling** makes this a new computer. You have to pair every phone again, and it takes up another place on your unlock code. If something isn’t working, restart PocketDesk in Home Assistant first.
 
 ## Backup and restore
@@ -179,17 +184,20 @@ ARM 版已在 ARM 電腦上測試過，但還沒有在 Raspberry Pi 或 Home Ass
    會看到：側邊欄出現 **PocketDesk**。
 6. **從側邊欄打開 PocketDesk。** 接下來的步驟，這一頁都要保持打開。
 
-   會看到：**這台 Home Assistant**，和 12 位數字的配對碼。數字被遮住時，按眼睛圖示。
-7. **在手機新增連線。** 打開 PocketDesk Remote，新增連線，選 **Connect**，輸入配對碼（或掃描 QR code），點**配對**。
+   會看到：**這台 Home Assistant**。新安裝時還會寫著**請先輸入名稱，才能讓別人連線。**
+7. **幫這台 Home Assistant 取名稱。** 按**輸入名稱…**，輸入最多 32 個字的名稱後儲存。手機上顯示的就是這個名稱。
+
+   會看到：12 位數字的配對碼。數字被遮住時，按眼睛圖示。
+8. **在手機新增連線。** 打開 PocketDesk Remote，新增連線，選 **Connect**，輸入配對碼（或掃描 QR code），點**配對**。
 
    會看到：手機請你到另一邊按允許。
-8. **在 Home Assistant 允許你的手機。** PocketDesk 那一頁會出現手機的名稱，請在 2 分鐘內完成。選好期限，再按**允許**：
+9. **在 Home Assistant 允許你的手機。** PocketDesk 那一頁會出現手機的名稱，請在 2 分鐘內完成。選好期限，再按**允許**：
    - **只有這一次**：這次連線結束就失效。
    - **今天**：到今天結束，之後會再問你。
    - **一直允許這台裝置**：之後不再問。自己的手機請選這個，家裡沒有人時也能連。
 
    會看到：手機開始打開 Home Assistant。
-9. **登入。** 用你自己的 Home Assistant 帳號登入。
+10. **登入。** 用你自己的 Home Assistant 帳號登入。
 
    會看到：你的儀表板。
 
@@ -205,6 +213,8 @@ ARM 版已在 ARM 電腦上測試過，但還沒有在 Raspberry Pi 或 Home Ass
 ## PocketDesk 頁
 
 **語言與外觀。** 在**一般**選**語言**：**跟隨系統**，或 9 種語言之一（English、繁體中文、简体中文、日本語、한국어、Español、Français、Italiano、Português (Brasil)）。再選**外觀**：**跟隨系統**、**淺色**或**深色**。選了立刻套用，由這個瀏覽器記住。
+
+**名稱。** 這台 Home Assistant 的名稱由你自己輸入，最多 32 個字。新安裝要先輸入名稱，才能讓別人連線。之後要改，到**一般**按**名稱**。手機上顯示的就是這個名稱。改名稱不會中斷連線，但已經配對的手機保留原本的名稱。
 
 **配對手機。** 配對請求會提醒你只允許自己或你信任的人。有人打電話要你唸出配對碼，通常是詐騙。
 
@@ -245,7 +255,7 @@ ARM 版已在 ARM 電腦上測試過，但還沒有在 Raspberry Pi 或 Home Ass
 
 ## 更新與移除
 
-- **更新**：配對與方案都會保留。
+- **更新**：配對與方案都會保留。從 1.0.3 之前的版本更新時，一切照常運作，名稱是 **Home Assistant**，可以自己改。
 - **移除再重新安裝**：會變成新的一台電腦，每支手機都要重新配對，解鎖碼也會多占一個名額。不正常時，請先到**設定 > 應用程式 > PocketDesk Remote**，按**重啟**。
 
 ## 備份與還原

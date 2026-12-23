@@ -1,5 +1,5 @@
 name: "PocketDesk Remote"
-version: "1.0.2"
+version: "1.0.3"
 slug: "pocketdesk"
 description: "Open this Home Assistant from the PocketDesk Remote app on your phone, with no router setup"
 url: "https://github.com/pocketdesk-remote/pocketdesk-home-assistant/tree/main/pocketdesk"

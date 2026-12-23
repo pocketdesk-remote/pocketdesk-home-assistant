@@ -17,7 +17,7 @@ https://github.com/pocketdesk-remote/pocketdesk-home-assistant
 
 1. **加入存放庫。** 按上面的連結；或打開**設定 > 應用程式 > 安裝應用程式**，從右上角的選單選**管理存放庫**，貼上網址，按**新增**。
 2. **安裝並啟動。** 找到 **PocketDesk Remote**，按**安裝**、**啟動**，再打開**於側邊欄顯示**。
-3. **配對手機。** 從側邊欄打開 **PocketDesk**；在手機的 PocketDesk Remote 新增 **Connect** 連線，輸入配對碼（或掃描 QR code）。
+3. **配對手機。** 從側邊欄打開 **PocketDesk**。新安裝時先按**輸入名稱…**，幫這台 Home Assistant 取名稱（最多 32 個字）。接著在手機的 PocketDesk Remote 新增 **Connect** 連線，輸入配對碼（或掃描 QR code）。
 4. **允許。** 回到 Home Assistant，選好期限，在 2 分鐘內按**允許**，再用你自己的 Home Assistant 帳號登入。
 
 需要：64 位元 Intel／AMD（amd64）或 64 位元 ARM（aarch64）機器上的 Home Assistant OS（Supervisor 2026.10.4 以上）、Home Assistant 的管理員帳號，以及裝了 PocketDesk Remote 1.3.0 以上的 iPhone、iPad 或 Android 裝置。
@@ -42,6 +42,7 @@ https://github.com/pocketdesk-remote/pocketdesk-home-assistant
 <details>
 <summary><b>Home Assistant 裡的 PocketDesk 頁</b></summary>
 
+- **名稱**：這台 Home Assistant 的名稱由你自己輸入（最多 32 個字）。新安裝要先輸入名稱，才能讓別人連線。從舊版更新的話，名稱是 **Home Assistant**，可以自己改。手機上顯示的就是這個名稱。改名稱不會中斷連線；已經配對的手機保留原本的名稱。
 - **語言與外觀**：在**一般**選**語言**（**跟隨系統**，或 9 種語言之一）與**外觀**（**跟隨系統**、**淺色**、**深色**），選了立刻套用。
 - **目前的連線**：看得到每個連線是**區網**、**直連**或**中繼**、**已加密**，以及連了多久。
 - **你的方案**：在 **Connect 方案**看得到解鎖碼末四碼、已開通台數與本月中繼用量。詳情見[說明文件](pocketdesk/DOCS.md#pocketdesk-頁)。
@@ -102,7 +103,7 @@ PocketDesk Remote 免費下載，Home Assistant 裡的 PocketDesk 也免費安�
 <summary><b>隱私</b></summary>
 
 - 你在 Home Assistant 看到的內容與操作，從手機到你的 Home Assistant 全程端對端加密，經過中繼時也一樣，我們看不到。
-- 我們的伺服器幫兩邊找到對方，會處理裝置識別碼、Home Assistant 那台機器的名稱與處理器類型、PocketDesk 的版本、連線紀錄（例如時間與中繼用量）與 IP 位址，詳情見[隱私權政策](https://pocketdesk.cc/privacy/)。
+- 我們的伺服器幫兩邊找到對方，會處理裝置識別碼、你幫這台 Home Assistant 取的名稱、那台機器的處理器類型、PocketDesk 的版本、連線紀錄（例如時間與中繼用量）與 IP 位址，詳情見[隱私權政策](https://pocketdesk.cc/privacy/)。
 - Home Assistant 裡的 PocketDesk 不要求讀取 Home Assistant 的設定資料夾，也不要求管理 Home Assistant 其他應用程式的權限。
 
 </details>
