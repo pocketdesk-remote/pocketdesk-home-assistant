@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.0.1
+
+Better connections.
+
+- Connecting from your phone is more reliable.
+- If something gets lost on the way, it is sent again sooner, so opening Home Assistant gets stuck less often on a poor network.
+- The first line of the Log tab now shows the version you installed.
+
+連線改進。
+
+- 從手機連線更穩定。
+- 資料在路上遺失時會更快補送，網路不好時，打開 Home Assistant 比較不會卡住。
+- 「日誌」分頁的第一行會寫出你安裝的版本。
+
 ## 1.0.0
 
 First release.
